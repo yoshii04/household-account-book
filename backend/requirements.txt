@@ -1,6 +1,6 @@
 fastapi==0.165.0
 starlette==1.10.0
-uvicorn[standard]==0.54.0
+uvicorn[standard]==0.55.0
 sqlalchemy==2.1.9
 alembic==1.20.1
 psycopg2-binary==2.9.13
@@ -13,5 +13,5 @@ pytest==9.2.0
 pytest-mock==3.17.0
 pytest-asyncio==1.5.0
 pytest-cov==7.1.0
-httpx==0.28.1  # テスト（TestClient）と通知（Slack 送信）で使用
-reportlab==5.1.1
+httpx==0.29.0  # テスト（TestClient）と通知（Slack 送信）で使用
+reportlab==5.1.3
